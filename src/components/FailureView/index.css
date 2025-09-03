@@ -1,0 +1,22 @@
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.failure {
+  width: 200px;
+  height: 200px;
+}
+.retry-btn {
+  background-color: #4656a1;
+  color: #ffffff;
+  width: 100px;
+  border-radius: 5px;
+}
+h1 {
+  color: #1e293b;
+}
+p {
+  color: #475569;
+}

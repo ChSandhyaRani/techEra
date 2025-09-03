@@ -1,0 +1,26 @@
+.home-container {
+  padding: 20px;
+}
+h1 {
+  color: #1e293b;
+}
+.courses-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+.course-items {
+  list-style-type: none;
+  margin: 40px;
+}
+.item-link {
+  text-decoration: none;
+  display: flex;
+}
+.home-img {
+  width: 70px;
+}
+.names {
+  padding: 5px;
+  color: #1e293b;
+  font-weight: bold;
+}
